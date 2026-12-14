@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://suikyo-mikuji.pages.dev/sitemap.xml
